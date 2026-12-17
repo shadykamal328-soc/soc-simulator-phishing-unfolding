@@ -13,6 +13,7 @@ Alert triage and incident investigation in the TryHackMe **SOC Simulator**, scen
 | Alerts in the queue | ~32 (phishing, process, execution) |
 | Outcome | One confirmed intrusion (phishing → reverse shell → data theft over DNS), escalated; noise alerts closed as false positives with evidence |
 | Time from attachment opened to data leaving the network | **about 5 minutes** |
+| My investigation time | **about 75 minutes** for the whole queue (TryHackMe estimate for the scenario: 1–2 hours). Goal for the next run: under 60 minutes with every alert investigated before closing |
 
 ## The incident in one picture
 
